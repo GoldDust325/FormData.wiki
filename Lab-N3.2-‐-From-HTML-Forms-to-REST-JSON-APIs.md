@@ -1,5 +1,3 @@
-# Lab N3.2: From HTML Forms to REST/JSON APIs
-
 ## Project Overview
 
 This lab extends the FormData Node.js and Express application developed in Lab N3.1.
